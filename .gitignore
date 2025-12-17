@@ -1,0 +1,53 @@
+# Data (don't commit - too large)
+mvtec_ad/
+*.tar.xz
+*.zip
+
+# Large model files (don't commit - regenerable)
+outputs/memory_banks/*.pt
+outputs/models/
+*.pth
+*.pkl
+*.h5
+
+# Keep visualizations for portfolio presentation!
+# outputs/visualizations/
+
+# Keep small result files
+# outputs/results/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Anaconda
+.conda/
+*.conda
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Gradio
+.gradio/
+gradio_flagged/
+
+# Logs
+*.log
+logs/

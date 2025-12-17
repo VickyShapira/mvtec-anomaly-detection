@@ -1,0 +1,6 @@
+Category,Train (Normal),Test (Normal),Test (Anomaly),Defect Types,# Defect Types,Image Size
+carpet,280,28,89,"color, cut, hole, metal_contamination, thread",5,1024x1024
+leather,245,32,92,"color, cut, fold, glue, poke",5,1024x1024
+metal_nut,220,22,93,"bent, color, flip, scratch",4,700x700
+pill,267,26,141,"color, combined, contamination, crack, faulty_imprint, pill_type, scratch",7,800x800
+transistor,213,60,40,"bent_lead, cut_lead, damaged_case, misplaced",4,1024x1024
